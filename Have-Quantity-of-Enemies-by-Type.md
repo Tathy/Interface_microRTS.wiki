@@ -1,0 +1,1 @@
+Have Quantity of Enemies by Type
