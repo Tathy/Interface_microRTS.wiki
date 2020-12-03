@@ -9,4 +9,4 @@
 ### [How to Use?](Initial-Screen)
 
 * [Initial Screen](Initial-Screen)
-  * [Linux OS](Installation---Linux-OS)
+  * [Basic Functions](Basic-Functions)
