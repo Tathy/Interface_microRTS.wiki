@@ -8,3 +8,7 @@ Necessary Information about MicroRTS
 ![geo3](imagens/light.png)
 ![geo3](imagens/ranged.png)
 ![geo3](imagens/heavy.png)
+
+In resume, the units, maps, and options allowed in MicroRTS are:
+![Original image from default repository](https://raw.githubusercontent.com/santiontanon/microrts/master/help.png)
+_Image linked from [Original MicroRTS' Github](https://github.com/santiontanon/microrts)_
