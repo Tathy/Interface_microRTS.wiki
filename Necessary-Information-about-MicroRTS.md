@@ -1,4 +1,5 @@
 In this section we define some important information about the MicroRTS and which units, obstacles, and possibilities you can find. The image below shows a typical MicroRTS map:
+
 ![Simple MicroRTS' Screen](imagens/microRTS_screen_1.png)
 
 
