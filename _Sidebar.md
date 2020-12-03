@@ -23,3 +23,6 @@
   * [Move to Coord](Move-to-Coord)
   * [Move Once to Coord](Move-Once-to-Coord)
 * [Understand ADD+ button](Understand-ADD-Plus--button)
+  * [New Simple](New-Simple)
+  * [New Conditional](New-Conditional)
+    * [Allies](Allies)
