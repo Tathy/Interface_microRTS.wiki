@@ -11,4 +11,5 @@ Necessary Information about MicroRTS
 
 In resume, the units, maps, and options allowed in MicroRTS are:
 ![Original image from default repository](https://raw.githubusercontent.com/santiontanon/microrts/master/help.png)
-_Image linked from [Original MicroRTS' Github](https://github.com/santiontanon/microrts)_
+
+> _Image linked from [Original MicroRTS' Github](https://github.com/santiontanon/microrts)_
