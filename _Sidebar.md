@@ -9,4 +9,4 @@
 ### [How to Use?](Initial-Screen)
 
 * [Initial Screen](Initial-Screen)
-  * [Basic Functions](Basic-Functions)
+* [Basic Functions](Basic-Functions)
