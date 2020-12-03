@@ -1,7 +1,7 @@
 ### [Interface - MicroRTS](Home)
 
 * [Home](Home)
-* [Necessary Information about MicroRTS](Necessary-Information-about-MicroRTS)
+* [Necessary Information](Necessary-Information-about-MicroRTS)
 * [Installation Instructions](Installation)
   * [Linux OS](Installation---Linux-OS)
   * [Mac OS](Installation-Mac-OS)
