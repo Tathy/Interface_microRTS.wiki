@@ -3,7 +3,10 @@ In this section, we define some important information about the MicroRTS and whi
 ![Simple MicroRTS' Screen](imagens/microRTS_screen_1.png)
 
 ### Map Geography 
-![geo1](imagens/geo_map_1.png)
+By default, the MicroRTS' map is a grided square as shown by the picture above, and contains some elements.
+
+![geo1](imagens/geo_map_1.png): Cells in black are considered empty positions. It means that units can move freely to these positions or build some structure there.
+
 ![geo2](imagens/geo_map_2.png)
 ![geo3](imagens/geo_map_3.png)
 ![geo3](imagens/barrack_1.png)
