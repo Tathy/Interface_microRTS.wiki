@@ -19,7 +19,7 @@ By default, the MicroRTS' map is a gridded square as shown by the picture above,
 
 ### Structures 
 ![geo3](imagens/barrack_1.png): This structure trains three kinds of special units: Light, heavy, and ranged. His status is:
-* Cost: 5 resources HP: 4 points
+* Cost: 5 resources * HP: 4 points
 
 ![geo3](imagens/base_1.png):
 
