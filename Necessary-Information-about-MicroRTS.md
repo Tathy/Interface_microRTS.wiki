@@ -18,7 +18,7 @@ By default, the MicroRTS' map is a gridded square as shown by the picture above,
 * **Damage**: The quantity of HP subtracted from a unit when the attacker performs an attack action.
 
 ### Structures 
-![geo3](imagens/barrack_1.png): This structure trains three kinds of special units: Light, heavy, and ranged. His status is:
+![geo3](imagens/barrack_1.png) **Barracks**: This structure trains three kinds of special units: Light, heavy, and ranged. His status is:
 * Cost: 5 resources 
 * HP: 4 points
 
