@@ -13,7 +13,7 @@
 * [Basic Functions](Basic-Functions)
 * [Managing Commands](Managing-Commands)
 * [The Work Pallet](The-work-pallet)
-* [Understanding ADD button](What-can-I-use-with-ADD)
+* [Understanding ADD button](How-can-I-use-with-ADD)
   * [Build](Build)
   * [Train](Train)
   * [Harvest](Harvest)
