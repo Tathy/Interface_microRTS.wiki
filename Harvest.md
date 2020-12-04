@@ -6,6 +6,6 @@ Harvest is an action that only is performed by the Workers. To simplify the comm
 
 ![](imagens/harv_1.png)
 
-When one worker gets the resource from a collection point, it reduces the number of resources available in the collection point, as the pictures below illustrate. 
+When one worker gets the resource from a collection point, it reduces the number of resources available in the collection point, as the pictures below illustrate. The total quantity of resources, that a player owns, is updated after the workers deliver the resource in a Base.
 
 ![](imagens/harv_2.png) ![](imagens/harv_3.png)
