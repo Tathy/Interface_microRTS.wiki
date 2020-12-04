@@ -2,4 +2,8 @@ The work pallet (image below) contains the necessary functions and commands to b
 
 ![Work Pallet](imagens/basic_fucntion_1.png)
 
-Using this work pallet or Menu is possible for the user to perform a lot of functionalities. Using the bottom Load(see more information here - [Load Details](https://github.com/Tathy/Interface_microRTS/wiki/Understand-Load-button))
+Using this work pallet or Menu is possible for the user to perform a lot of functionalities. Using the button **Load**(see more information here - [Load Details](https://github.com/Tathy/Interface_microRTS/wiki/Understand-Load-button)) is possible to bring some scripts (strategies) developed by you and saved (in .txt files) in the folder _savedScripts_ (in the same path that your java program). 
+
+Using the button **Save**, you can save (in .txt) a strategy built by you using the interface. To perform this action, write the name of the file, in the text field, close to the button "SAVE" and press this button. Your script will be stored in the folder _savedScripts_ with the name given by you.
+
+Using the button **Start**, **Pause**, and **Restart** (placed at the bottom of the Menu), you can control the battle simulation that is performing in the MicroRTS' courtyard. 
