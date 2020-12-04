@@ -1,4 +1,8 @@
-This command is responsible for build structures as Base and Barracks. The build has the following structure shown, graphically, in the picture below.
+This command is responsible for build structures as Base and Barracks. The build has the following textual structure:
+
+### build(`<type>`,`<quantity>`,`<direction>`)
+
+The picture below shows how the command is filled up by the interface.
 
 ![Build Options](imagens/build_1.png)
 
