@@ -22,17 +22,22 @@ By default, the MicroRTS' map is a gridded square as shown by the picture above,
 * Cost: 5 resources 
 * HP: 4 points
 
-![geo3](imagens/base_1.png):
+![geo3](imagens/base_1.png): **Base**: This structure trains the units called Workers. His status is:
+* Cost: 10 resources 
+* HP: 10 points
 
 ### Units
-![geo3](imagens/worker.png)
-![geo3](imagens/light.png)
-![geo3](imagens/ranged.png)
-![geo3](imagens/heavy.png)
+![geo3](imagens/worker.png) Workers harvest resources, build structures, and attack other units. They have cost equal to 1 resource, HP equal to 1 point, and damage equal to 1.
 
-### Basic Target Definitions
+![geo3](imagens/light.png) Light unit is considered a melee attack (need to be close to another unit to attack) with low damage and high speed. The cost to train is equal to 2 resources, HP equal to 4 points, and damage equal to 2.
+
+![geo3](imagens/ranged.png) Ranged unit is the only unit able to attack distant units. This unit can attack other units in the eight directions available. The cost to train is equal to 2 resources, HP equal to 2 points, and damage equal to 1.
+
+![geo3](imagens/heavy.png) Heavy unit is considered a melee attack (need to be close to another unit to attack) with high damage and HP, but slow speed. The cost to train is equal to 2 resources, HP equal to 8 points, and damage equal to 4.
 
 ### Attack Directions
+Units can attack in for directions: Right, Left, Up, and Down. Only Ranged can attack in eight directions.
+
 ***
 
 In resume, the units, maps, and options allowed in MicroRTS are:
