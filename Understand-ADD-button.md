@@ -15,3 +15,5 @@ The simple commands that you can select are:
 * [Move to Unit](https://github.com/Tathy/Interface_microRTS/wiki/Move-to-Unit)
 * [Move to Coord](https://github.com/Tathy/Interface_microRTS/wiki/Move-to-Coord)
 * [Move Once to Coord](https://github.com/Tathy/Interface_microRTS/wiki/Move-Once-to-Coord)
+
+When you finish setting up your simple command, click on the button **+** (placed on the left bottom side) to transfer it to the main screen.
