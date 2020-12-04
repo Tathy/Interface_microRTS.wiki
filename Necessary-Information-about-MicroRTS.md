@@ -22,7 +22,7 @@ By default, the MicroRTS' map is a gridded square as shown by the picture above,
 * Cost: 5 resources 
 * HP: 4 points
 
-![geo3](imagens/base_1.png): **Base**: This structure trains the units called Workers. His status is:
+![geo3](imagens/base_1.png) **Base**: This structure trains the units called Workers. His status is:
 * Cost: 10 resources 
 * HP: 10 points
 
