@@ -9,4 +9,5 @@ Using the buttons **ADD** or **ADD+**, you can select and stack new commands. Th
 
 ### Summarize
 In short, the manager command process is executed by the buttons **ADD**, **ADD+**, **UP**, **DOWN**, and **DEL**. We summarize these commands in the figure below.
+
 ![Managing Commands](imagens/managingCommands_1.png)
