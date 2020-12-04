@@ -1,6 +1,6 @@
 Move to Coord is a simple command used to send a specific unit type to coordinates defined previously. The textual structure is defined by:
 
-### moveToCoord(<Type>,<x-coordinate>,<y-coordinate>)
+### moveToCoord(`<Type>`,`<x-coordinate>`,`<y-coordinate>`)
 
 The picture below shows which options you need to select or define to use the command.
 
