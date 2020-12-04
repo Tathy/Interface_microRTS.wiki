@@ -6,4 +6,6 @@ Using this work pallet or Menu is possible for the user to perform a lot of func
 
 Using the button **Save**, you can save (in .txt) a strategy built by you using the interface. To perform this action, write the name of the file, in the text field, close to the button "SAVE" and press this button. Your script will be stored in the folder _savedScripts_ with the name given by you.
 
-Using the button **Start**, **Pause**, and **Restart** (placed at the bottom of the Menu), you can control the battle simulation that is performing in the MicroRTS' courtyard. 
+Using the button **Start**, **Pause**, and **Restart** (placed at the bottom of the Menu), you can control the battle simulation that is performing in the MicroRTS' courtyard. If you change the map, using the Listbox called Select Map, you need to **Restart** the courtyard to see the effects.
+
+Flaps called Script 1 and Script 2 determine which play the strategy will be applied, it means which script each play will use in the game. You can change the scripts (script 2 turns script 1 and so on) using the button **Switch**.
