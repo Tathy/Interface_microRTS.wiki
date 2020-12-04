@@ -7,4 +7,6 @@ Using the buttons **ADD** or **ADD+**, you can select and stack new commands. Th
 2. Using the button **UP** and **DOWN**, change the order according to your interest.
 3. After each movement, you can restart the simulation, using the button **Restart** at the bottom of the Work Pallet.
 
+### Summarize
+In short, the manager command process is executed by the buttons **ADD**, **ADD+**, **UP**, **DOWN**, and **DEL**. We summarize these commands in the figure below.
 ![Managing Commands](imagens/managingCommands_1.png)
