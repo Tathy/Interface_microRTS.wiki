@@ -21,3 +21,5 @@ Below, there are some pictures to illustrate how the attack works for each unit.
 ![Attack](imagens/attack_3.png)
 ![Attack](imagens/attack_4.png)
 ![Attack](imagens/attack_5.png)
+
+If you have any questions to understand the units shown in the pictures above, please look at [Units Information](https://github.com/Tathy/Interface_microRTS/wiki/Necessary-Information-about-MicroRTS)
