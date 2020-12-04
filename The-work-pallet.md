@@ -4,7 +4,7 @@ When you start the Java application, on the right side, there is the work pallet
 
 In short, the options contained in the pallet are:
 * Tabs **Script 1** and **Script 2**: Each "player" has his specific strategy to play the game. Player 1 is colored with border blue and Player 2 with border red. You can build or load different scripts for each player during your creative building process. We sent in the package some scripts saved as templates to help you in the process. Using the button **Load** (see [Load Button](https://github.com/Tathy/Interface_microRTS/wiki/Understand-Load-button)) to charge one of these scripts in order to help you to evaluate how good your script is. 
-* Button ADD: See [How can I use the button ADD?](https://github.com/Tathy/Interface_microRTS/wiki/How-can-I-use-with-ADD).
+* Button ADD: See [How can I use the button ADD?](https://github.com/Tathy/Interface_microRTS/wiki/Understand-ADD-button).
 * Button ADD+: See [How can I use the button ADD+?](https://github.com/Tathy/Interface_microRTS/wiki/Understand-ADD-Plus--button).
 * Button Load: See [Loading Saved Scripts](https://github.com/Tathy/Interface_microRTS/wiki/Understand-Load-button).
 * Button DEL: With a fragment selected in the blank panel below the buttons, you can remove a specific command using this button.
