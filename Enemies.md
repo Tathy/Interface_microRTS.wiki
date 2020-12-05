@@ -3,6 +3,7 @@ These booleans are shown by the picture below:
 
 ![](imagens/enemies.png) 
 
+Each option is listed below and has a specific structure:
 
 * [Have Quantity of Enemies by Type](Have-Quantity-of-Enemies-by-Type)
 * [Have Enemies Strongest](Have-Enemies-Strongest)
