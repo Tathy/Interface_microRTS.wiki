@@ -1,1 +1,1 @@
-New Simple
+New Simple allows the programmer to use the same commands as **ADD**. See [ADD Button](https://github.com/Tathy/Interface_microRTS/wiki/Understand-ADD-button) to understand which commands you can select.
