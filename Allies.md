@@ -1,5 +1,6 @@
 Conditions focused on allies units are booleans that will check if a specific situation is happing with your player. 
 These booleans are shown by the picture below:
+
 ![](imagens/allies.png) 
 
 Each option is listed below and has a specific structure:
