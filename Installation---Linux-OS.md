@@ -7,4 +7,4 @@ Here, we have the steps to run our interface in your Linux OS.
 > sudo apt install oracle-java14-set-default
 2. Download the package for Linux at this LINK. 
 3. Extract the _.tar.gz_ file in a directory where the program can run and write on disk.
-4. Run the application using your terminal by using the command java -jar MicroRTS.jar
+4. Run the application using your terminal by using the command > java -jar MicroRTS.jar
