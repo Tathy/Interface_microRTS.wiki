@@ -39,3 +39,4 @@
       * [Have Enemies in Units Range](Have-Enemies-in-Units-Range)
 * [Understanding Load button](Understand-Load-button)
 * [Understanding Save button](Understanding-Save-button)
+* [How is my script executed?](Explaining-how-the-script-is-executed)
