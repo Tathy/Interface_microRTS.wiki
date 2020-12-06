@@ -1,8 +1,8 @@
 Load button (see picture below) is an important trick that helps you to re-test previously saved scripts (strategies). You can use the Load button to:
 
-* Load previously save scripts to use them as templates.
-* Change some previously save scripts in different maps.
-* Using previously save scripts as enemies and so on.
+* Load previously saved scripts to use them as templates.
+* Change some previously saved scripts in different maps.
+* Using previously saved scripts as enemies and so on.
 
 ![Load Example](imagens/load_1.png)
 
