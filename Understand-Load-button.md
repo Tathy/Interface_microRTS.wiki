@@ -13,3 +13,7 @@ Once you click on the **LOAD** button, the following screen will pop up on your 
 If you have a lot of scripts saved in the folder, probably the task to pick one script can be a little problematic. To help the experience, we introduce a filter that can be used to help you in the process to find your script. To use this easiness, you need to write a fragment of text in the textbox and click the button as the image below suggests. In this example, the screen shows a search for the script "LightRush.txt", where we wrote "Lig" and all the scripts with this occurrence were listed after clicked on the button with the triangle picture, placed right in the textbox.
 
 ![Load Example](imagens/load_3.png)
+
+After select, one script, check if the script is highlighted in the ListBox (as the example below), indicating which of the scripts you have picked. Now, you can click on the **Load** button, placed at the bottom of the page, to load your script and return to the main screen.
+
+![Load Example](imagens/load_4.png)
