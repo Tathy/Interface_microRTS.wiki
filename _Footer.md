@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fnews.blizzard.com%2Fen-us%2Fblizzard%2F23229495%2Ffinding-the-fun-real-time-strategy-games-for-beginners&psig=AOvVaw0aCHBHrgQHkoMMxhKNZ66I&ust=1607363576587000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOiy-Iv2ue0CFQAAAAAdAAAAABAD)
