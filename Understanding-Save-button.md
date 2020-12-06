@@ -3,7 +3,7 @@
 * Save your scripts to use them as templates or in a posterior moment.
 * Stop your work to return a posterior time.
 
-![Load Example](imagens/load_1.png)
+![Load Example](imagens/save_t_5.png)
 
 To save your strategy, check if you have at least one command in the black panel, as we suggest in the picture below.
 ![Load Example](imagens/save_t_1.png)
