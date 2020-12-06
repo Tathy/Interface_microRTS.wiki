@@ -1,7 +1,14 @@
 # An Interface to Build Interpretable Strategies to MicroRTS
 
 ***
-* Write about microRTS
+MicroRTS is an RTS game developed for research purposes that is actively used as a competition testbed for evaluating and comparing
+state-of-the-art approaches. 
+If you have any interesting to understand a little bit more about the platform please, look at these links:
+
+* [Original MicroRTS' Github](https://github.com/santiontanon/microrts)
+* [MicroRTS' Competition Website](https://sites.google.com/site/micrortsaicompetition/microrts)
+* [First MicroRTS Competition Report](http://www.dpi.ufv.br/~lelis/papers/2018/ontanonBSML18.pdf)
+
 
 # Interface MicroRTS
 In this project, we introduce an interface to simplify the development of scripts for MicroRTS.
