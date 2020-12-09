@@ -14,6 +14,6 @@ If you have a lot of scripts saved in the folder, probably the task to pick one 
 
 ![Load Example](imagens/load_3.png)
 
-After select, one script, check if the script is highlighted in the ListBox (as the example below), indicating which of the scripts you have picked. Now, you can click on the **Load** button, placed at the bottom of the page, to load your script and return to the main screen.
+After select one script, check if the script is highlighted in the ListBox (as the example below), indicating which of the scripts you have picked. Now, you can click on the **Load** button, placed at the bottom of the page, to load your script and return to the main screen.
 
 ![Load Example](imagens/load_4.png)
