@@ -7,6 +7,8 @@ By default, the MicroRTS' map is a gridded square as shown by the picture above,
 
 ![geo1](imagens/geo_map_1.png): Cells in black are considered empty positions. It means that units can move freely to these positions or build some structure there.
 
+<img style="float: right;" src="imagens/geo_map_1.png"> TESTE
+
 ![geo2](imagens/geo_map_2.png): Cells colored as light-green are called sources and they can be collected by units called _Workers_. Resources are special elements in the maps used to build structures or train units. They are non-renewable, which means that once the player collects all quantity of resources available (the number displayed in the light-green cell appoints how many resources it contains) the original place where the resource was, is turned into an empty position.
 
 ![geo3](imagens/geo_map_3.png): Cells colored as dark-green are fixed obstacles in the map and can't be removed. Units can't cross through obstacles or destroy them. However, ranged units (we will introduce these units later) can attack over.
