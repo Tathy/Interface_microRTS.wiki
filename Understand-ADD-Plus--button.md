@@ -2,7 +2,7 @@ The button **ADD+** (see picture below) is used to introduce simple and complex 
 
 ![Full screen](imagens/add_plus_2.png)
 
-Once you click the button **ADD+**, a screen will pop up on your screen (see picture below). We summarized the principal commands and buttons displayed by the interface and how you can use them.
+Once you click the button **ADD+**, a new screen will pop up (see picture below). We summarized the principal commands and buttons displayed by the interface and how you can use them.
 
 ![Full screen](imagens/add_plus_1.png)
 
