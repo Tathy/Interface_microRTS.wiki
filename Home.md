@@ -1,7 +1,7 @@
 # An Interface to Build Interpretable Strategies to MicroRTS
 
 ***
-MicroRTS is an RTS game developed for research purposes that is actively used as a competition testbed for evaluating and comparing
+MicroRTS is a RTS game developed for research purposes that is actively used as a competition testbed for evaluating and comparing
 state-of-the-art approaches. 
 If you have any interesting to understand a little bit more about the platform please, look at these links:
 
