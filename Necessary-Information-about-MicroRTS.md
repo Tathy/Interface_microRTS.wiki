@@ -19,7 +19,7 @@ Cells colored as dark-green are fixed obstacles in the map and can't be removed.
 
 ### Units' Characteristics 
 * **Cost**: The number of resources necessary for training units or build structures.
-* **Hit Points (HP)**: Correspond to the amount of damage a unit or structure can suffer. If the HP reaches zero, the units or structure is removed do the game.
+* **Hit Points (HP)**: Correspond to the amount of damage a unit or structure can suffer. If the HP reaches zero, the units or structure is removed to the game.
 * **Range**: Distance that a unit can interact with another. It is important because defining the attack distance, for example.
 * **Damage**: The quantity of HP subtracted from a unit when the attacker performs an attack action.
 
