@@ -1,6 +1,6 @@
 When you run the application, the first contact with it will be a screen composed by:
 1. The MicroRTS' courtyard (the large grided square);
-2. A work pallet (a sided collection of options and buttons).
+2. A work pallet, a sided collection of buttons.
 The picture below shows how the application is shown as soon as the application starts.
 ![Initial Screen](imagens/initial_screen_1.png)
 
