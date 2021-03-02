@@ -13,3 +13,5 @@ Flaps called Script 1 and Script 2 determine which player the strategy will be a
 Button **Chat** opens a screen that can be used to contact the developers. This resource guarantees anonymity for all users that want to do some questions, suggestions, or need some help in the process.
 
 Button **Wiki** opens this website in the browser.
+
+Button **Pallets** provides four-color patterns and two background colors. See [Button Paletts](https://github.com/Tathy/Interface_microRTS/wiki/Understand-Load-button) to more information.
