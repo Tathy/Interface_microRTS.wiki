@@ -13,6 +13,7 @@
 * [Basic Functions](Basic-Functions)
 * [Managing Commands](Managing-Commands)
 * [The Work Pallet](The-work-pallet)
+* [Understanding Paletts button](Understand-Paletts-button)
 * [Understanding ADD button](Understand-ADD-button)
   * [Build](Build)
   * [Train](Train)
