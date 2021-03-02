@@ -9,3 +9,7 @@ Using the button **Save**, you can save (in .txt) a strategy built by you using 
 Using the button **Start**, **Pause**, and **Restart** (placed at the bottom of the Menu), you can control the battle simulation that is performing in the MicroRTS' courtyard. If you change the map, using the Listbox called Select Map, you need to **Restart** the courtyard to see the effects. To understand, a little bit deeper, how your script is executed, please see [Script Execution ](https://github.com/Tathy/Interface_microRTS/wiki/Explaining-how-the-script-is-executed).
 
 Flaps called Script 1 and Script 2 determine which player the strategy will be applied, it means which script each player will use in the game. You can change the scripts (script 2 turns script 1 and so on) using the button **Switch Scripts**.
+
+Button **Chat** opens a screen that can be used to contact the developers. This resource guarantees anonymity for all users that want to do some questions, suggestions, or need some help in the process.
+
+Button **Wiki** opens this website in the browser.
