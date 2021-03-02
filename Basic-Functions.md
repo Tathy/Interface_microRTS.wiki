@@ -14,4 +14,4 @@ Button **Chat** opens a screen that can be used to contact the developers. This 
 
 Button **Wiki** opens this website in the browser.
 
-Button **Pallets** provides four-color patterns and two background colors. See [Button Paletts](https://github.com/Tathy/Interface_microRTS/wiki/Understand-Load-button) to more information.
+Button **Pallets** provides four-color patterns and two background colors. See [Button Paletts](https://github.com/Tathy/Interface_microRTS/wiki/Understand-Paletts-button) to more information.
