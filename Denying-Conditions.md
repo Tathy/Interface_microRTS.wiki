@@ -5,5 +5,7 @@ The button **+!** can be used to change the boolean condition denning his answer
 
 ![Denning ](imagens/den_button.png)
 
-Using this command, you will change the command for this strucuture:
+Using this command, you will change the command for this structure:
 ### IF (``!<boolean>``)
+
+The symbol **!** is equal, in meaning, to the operator "not" in almost every programming language.
