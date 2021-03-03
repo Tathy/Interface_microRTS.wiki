@@ -7,3 +7,8 @@ The script composed in the picture above has 3 commands: Harvest, Train, and Att
 
 ![Example 2](imagens/how_ex_2.png)
 
+Let's imagine a situation where the map doesn't have any resources to be harvested. The execution of the script will be as follow:
+
+![Example 3](imagens/how_ex_3.png)
+
+These two examples introduce how the scripts are executed by our interface.
