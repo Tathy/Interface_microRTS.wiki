@@ -25,6 +25,7 @@
   * [Move Once to Coord](Move-Once-to-Coord)
 * [Understanding ADD+ button](Understand-ADD-Plus--button)
   * [New Simple](New-Simple)
+  * [Denying Conditions](Denying-Conditions)
   * [New Conditional](New-Conditional)
     * [Allies](Allies)
       * [Have Quantity of Units by Type](Have-Quantity-of-Units-by-Type)
