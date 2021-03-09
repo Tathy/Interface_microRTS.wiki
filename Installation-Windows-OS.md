@@ -1,7 +1,7 @@
 Here, we have the steps to run our interface in your Windows OS.
 
 1. Install JDK14 (JDK14-jdk-14_windows-x64_bin.exe) using the link -> https://www.oracle.com/java/technologies/javase/jdk14-archive-downloads.html. If you got yourself stuck, please see the tutorial https://java.tutorials24x7.com/blog/how-to-install-java-14-on-windows.
-2. After installed JDK14, you need to download JavaFX into your JDK14. To download the JavaFX go to the link https://gluonhq.com/products/javafx/ and look for version 14, following the image below.
+2. After installed JDK14, you need to download JavaFX into your JDK14. To download the JavaFX go to the link https://gluonhq.com/products/javafx/ and look for version 11, following the image below.
 
 ![JavaFx Download](imagens/windows_javafx_download.png)Installation Windows OS
 
